@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FCFAF7;
+    color: #2C2C2C;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom luxury typography utilities */
+.font-serif-luxury {
+  font-family: var(--font-serif);
+}
+
+.font-sans-luxury {
+  font-family: var(--font-sans);
+}
+
+/* Glassmorphism & Luxury Glow Effects */
+.glass-panel {
+  background: rgba(252, 250, 247, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(200, 155, 94, 0.15);
+}
+
+.glass-panel-dark {
+  background: rgba(74, 46, 36, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(231, 216, 200, 0.15);
+}
+
+.gold-glow {
+  box-shadow: 0 20px 50px -10px rgba(200, 155, 94, 0.25);
+}
+
+.gold-glow-lg {
+  box-shadow: 0 30px 80px -15px rgba(200, 155, 94, 0.35);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #4A2E24 0%, #C89B5E 50%, #4A2E24 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-accent-gradient {
+  background: linear-gradient(135deg, #E7D8C8 0%, #C89B5E 50%, #E7D8C8 100%);
+}
+
+.gold-shimmer-border {
+  border-image: linear-gradient(135deg, rgba(200,155,94,0.4), rgba(231,216,200,0.8), rgba(200,155,94,0.4)) 1;
+}
+
+/* Luxury custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FCFAF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #E7D8C8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C89B5E;
+}
+
+/* Subtle image tilt smoothing */
+.tilt-perspective {
+  perspective: 1000px;
+}
+
+/* Sophisticated Gold Shimmer for Skeleton Loader */
+@keyframes gold-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(231, 216, 200, 0.35) 0%,
+    rgba(200, 155, 94, 0.3) 50%,
+    rgba(231, 216, 200, 0.35) 100%
+  );
+  background-size: 200% 100%;
+  animation: gold-shimmer 2s infinite ease-in-out;
+}
+

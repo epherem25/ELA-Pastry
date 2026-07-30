@@ -1,0 +1,6 @@
+{
+  "name": "ELA Pastry",
+  "description": "Bespoke luxury cakes and artisanal pastry masterpieces. The Art of Sweetness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
